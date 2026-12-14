@@ -1,10 +1,18 @@
 function toggleMenu() {
     let navbar = document.querySelector('.navbar');
-    navbar.classList.toggle('hover');
+    let isOpen = navbar.classList.toggle('open');
+    document.getElementById('menu-toggle').setAttribute('aria-expanded', isOpen);
 }
 
+document.querySelectorAll('.navbar a').forEach(function(link) {
+    link.addEventListener('click', function() {
+        document.querySelector('.navbar').classList.remove('open');
+        document.getElementById('menu-toggle').setAttribute('aria-expanded', false);
+    });
+});
+
 function telegram() {
-    window.open("https://web.telegram.org/k/#@itzemmanuelaquino", "_blank");
+    window.open("https://t.me/itzemmanuelaquino", "_blank");
 }
 
 function instagram() {
@@ -17,11 +25,11 @@ videos.forEach(function(video) {
     let container = video.closest(".project-card");
 
     container.addEventListener("mouseenter", function() {
-        video.play();
+        video.play().catch(function() {});
     });
 
     container.addEventListener("mouseleave", function() {
         video.pause();
-        video.currentTime = 0;
+        video.load(); 
     });
 });
