@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Emman's Portfolio</title>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -9,6 +11,7 @@
 <body>
     <div class="container">
     <header class="header">
+        <button type="button" id="menu-toggle" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></button>
         <ul class="navbar">
             <li>
             <a href="#home">Home</a>
@@ -31,7 +34,6 @@
         </ul>
     </header>
 
-    <i class="fa-solid fa-bars" id="menu-toggle" onclick="toggleMenu()"></i>
     <section id="home" class="home">
         <div class="home-content">
             <img src="images/IMG_20230613_175123.png" alt="">
@@ -41,8 +43,8 @@
                     <span>BSIT 2-1 Student</span>
                 </div>
                 <div class="socials">
-                    <i id="telegram" class="fa-brands fa-telegram" onclick="telegram()"></i></a>
-                    <i id="instagram" class="fa-brands fa-instagram" onclick="instagram()"></i></a>
+                    <i id="telegram" class="fa-brands fa-telegram" onclick="telegram()"></i>
+                    <i id="instagram" class="fa-brands fa-instagram" onclick="instagram()"></i>
                 </div>
             </div>
         </div>
@@ -57,8 +59,8 @@
                 <p>
                     Hello! I'm Emmanuel I. Aquino, a second-year BSIT student at the Polytechnic University of the Philippines - San Pedro Campus, born on July 10, 2007.
                     I'm mostly interested in technology, music, and multimedia projects. I enjoy playing the drums, exploring production, video editing, graphic design, and playing online games.
-                    I'm always a curious person who likes understanding how things work especially on fields that gets my attention.
-                    I continuously learning new skills and improving myself as an IT student.  
+                    I'm always a curious person who likes understanding how things work especially in fields that get my attention.
+                    I am continuously learning new skills and improving myself as an IT student.  
                 </p>
             </div>
         </div>
@@ -80,16 +82,16 @@
 
                 <div class="project-card">
                     <a href="https://www.facebook.com/share/v/1GKFPx3oAm/" target="_blank">
-                        <video id="camp-video" muted loop>
+                        <video id="camp-video" muted loop playsinline preload="metadata" poster="images/sadoz thumbnail.png">
                             <source src="images/SADOZ TEASER FINAL.mp4" type="video/mp4">
                         </video>
-                        <h4>SADOZ 9th Anniversay Teaser</h4>
+                        <h4>SADOZ 9th Anniversary Teaser</h4>
                     </a>
                 </div>
 
                 <div class="project-card">
                     <a href="https://youtu.be/r9m7fN4keHM" target="_blank">
-                        <video id="yoursong-video" muted loop>
+                        <video id="yoursong-video" muted loop playsinline preload="metadata" poster="images/r9m7fN4keHM-HD.jpg">
                             <source src="images/Your Song Parokya ni Edgar (MV).mp4" type="video/mp4">
                         </video>
 
@@ -99,7 +101,7 @@
 
                 <div class="project-card">
                     <a href="https://www.facebook.com/share/p/1CDAjYJXMk/" target="_blank">
-                        <img src="images/COUPLES & SENIORS FELLOWSHIP.png">
+                        <img src="images/COUPLES & SENIORS FELLOWSHIP.png" alt="Love Begins at Home">
                         <h4>LOVE BEGINS AT HOME</h4>
                     </a>
                 </div>
@@ -183,13 +185,13 @@
                 <div class="achievement-card">
                     <span>03</span>
                     <h4>High School Graduate with Honors</h4>
-                    <p>General Mariano Alvarez Technical High School<Br>(S.Y. 2022-2023)</p>
+                    <p>General Mariano Alvarez Technical High School<br>(S.Y. 2022-2023)</p>
                 </div>
 
                 <div class="achievement-card">
                     <span>04</span>
                     <h4>SHS Graduate with High Honors</h4>
-                    <p>General Mariano Alvarez Technical High School<Br>(S.Y. 2024-2025)</p>
+                    <p>General Mariano Alvarez Technical High School<br>(S.Y. 2024-2025)</p>
                 </div>
 
                 <div class="achievement-card">
@@ -230,6 +232,7 @@
                 <textarea placeholder="Your Message" required></textarea>
 
                 <button type="submit">Send Message</button>
+                <p class="form-status" role="status"></p>
             </form>
 
             <div class="contact-socials">
@@ -239,7 +242,6 @@
                 <a href="https://t.me/itzemmanuelaquino" target="_blank">
                     <i class="fa-brands fa-telegram"></i> Telegram
                 </a>
-            </div>
             </div>
 
         </div>
